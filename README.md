@@ -41,6 +41,7 @@ This list emphasizes maintained tools, official documentation, privacy-conscious
 - [EPUBCheck](https://github.com/w3c/epubcheck) - Official EPUB conformance checker maintained by the W3C publishing community.
 - [Kindle Previewer](https://kdp.amazon.com/en_US/help/topic/G202131170) - Official desktop previewer for checking how books render across Kindle devices and apps.
 - [E-book Conversion](https://manual.calibre-ebook.com/conversion.html) - Guidance for converting and tuning documents for e-readers with calibre.
+- [Drop2Read](https://github.com/escapism-commits/Drop2Read) - Sends selected books from Finder to a Kindle email address using Apple Mail on macOS.
 - [Send to Kindle for Chrome](https://www.amazon.com/sendtokindle/chrome) - Official browser extension for sending web pages to a Kindle library.
 - [Push to Kindle](https://www.fivefilters.org/push-to-kindle/) - Browser and mobile tools for turning readable web pages into Kindle documents.
 
